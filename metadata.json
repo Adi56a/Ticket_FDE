@@ -1,0 +1,6 @@
+{
+  "name": "Customer Support Ticketing",
+  "description": "An AI-powered ISP broadband customer support ticketing system with automatic AI priority & tag triage, PostgreSQL/Supabase persistence, and resolver queue management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
